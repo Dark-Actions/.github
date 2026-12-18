@@ -1,3 +1,4 @@
+
 <p align="center">
   <a href="https://darkian.co">
     <img src="https://avatars.githubusercontent.com/u/200270380?s=200&amp;v=4" alt="Logo de Darkian" width="128" />
@@ -25,7 +26,7 @@ Somos **Darkian S.A.S.**, un equipo colombiano que desarrolla software para comu
 
 ### 2021 · Los primeros años programando
 
-Marcelo Bravo Solé (**JERE**) y Sebastián Sirrett compartían una ambición desde niños: construir software capaz de mejorar las herramientas que la gente usa todos los días. Estaban aprendiendo y querían encontrar a más personas con quienes compartir ideas, hacer preguntas y probar lo que construían. Entrar a las comunidades de programación de entonces fue difícil por su edad y su poca experiencia.
+[Marcelo Bravo Solé (**JERE**)](https://bravosole.com/) y [Sebastián Sirrett](https://sirrett.dev/) compartían una ambición desde niños: construir software capaz de mejorar las herramientas que la gente usa todos los días. Estaban aprendiendo y querían encontrar a más personas con quienes compartir ideas, hacer preguntas y probar lo que construían. Entrar a las comunidades de programación de entonces fue difícil por su edad y su poca experiencia.
 
 De ahí surgió una de las decisiones que más marcó nuestra trayectoria: crear un espacio propio donde aprender programando, conocer a otros desarrolladores y poner las ideas a prueba con gente que pudiera usarlas.
 
@@ -52,6 +53,8 @@ Darkian tomó forma como empresa a partir de ese recorrido. Conservamos el traba
 Queremos que desde Colombia se construyan herramientas capaces de responder a necesidades locales y competir en mercados exigentes. Para nosotros, incorporar inteligencia artificial empieza por identificar dónde puede mejorar un proceso concreto, desde preparar ejercicios para un estudiante hasta integrar un asistente en el flujo de atención de un negocio.
 
 La historia completa de esos primeros años está contada por JERE en [*Del poder: cómo transformar el sistema desde dentro*](https://bravosole.com/blog/del-poder).
+
+También puedes conocer la trayectoria y los proyectos personales de nuestros fundadores en [bravosole.com](https://bravosole.com/) y [sirrett.dev](https://sirrett.dev/).
 
 ## Bots para Discord
 
@@ -141,14 +144,14 @@ Clases virtuales en vivo para aprender a programar desde cero y publicar un proy
 
 ## Equipo
 
-| Persona | Rol |
-| --- | --- |
-| **Marcelo Bravo Solé (JERE)** · [@jeremiasbots](https://github.com/jeremiasbots) | Fundador y presidente |
-| **Sebastián Sirrett** | Cofundador y vicepresidente |
-| **Samuel Muriel** | Vicepresidente segundo y líder de producto |
-| **Aldair Orellana Pulce** | Coordinador académico |
-| **Juan Camilo Fernández** | Gerente de Relaciones Públicas |
-| **Ángel David Bautista** | Jefe de Programación y Marketing |
+| Persona | Rol | Sitio web |
+| --- | --- | --- |
+| **Marcelo Bravo Solé (JERE)** · [@jeremiasbots](https://github.com/jeremiasbots) | Fundador y presidente | [bravosole.com](https://bravosole.com/) |
+| **Sebastián Sirrett** | Cofundador y vicepresidente | [sirrett.dev](https://sirrett.dev/) |
+| **Samuel Muriel** | Vicepresidente segundo y líder de producto | |
+| **Aldair Orellana Pulce** | Coordinador académico | |
+| **Juan Camilo Fernández** | Gerente de Relaciones Públicas | |
+| **Ángel David Bautista** | Jefe de Programación y Marketing | |
 
 [Conoce al equipo de Darkian](https://darkian.co/sobre-nosotros)
 
