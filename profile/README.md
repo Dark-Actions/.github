@@ -26,7 +26,7 @@ Somos **Darkian S.A.S.**, un equipo colombiano que desarrolla software para comu
 
 ### 2021 · Los primeros años programando
 
-[Marcelo Bravo Solé (**JERE**)](https://bravosole.com/) y [Sebastián Sirrett](https://sirrett.dev/) compartían una ambición desde niños: construir software capaz de mejorar las herramientas que la gente usa todos los días. Estaban aprendiendo y querían encontrar a más personas con quienes compartir ideas, hacer preguntas y probar lo que construían. Entrar a las comunidades de programación de entonces fue difícil por su edad y su poca experiencia.
+[Marcelo Bravo Solé (**Jere**)](https://bravosole.com/) y [Sebastián Sirrett](https://sirrett.dev/) compartían una ambición desde niños: construir software capaz de mejorar las herramientas que la gente usa todos los días. Estaban aprendiendo y querían encontrar a más personas con quienes compartir ideas, hacer preguntas y probar lo que construían. Entrar a las comunidades de programación de entonces fue difícil por su edad y su poca experiencia.
 
 De ahí surgió una de las decisiones que más marcó nuestra trayectoria: crear un espacio propio donde aprender programando, conocer a otros desarrolladores y poner las ideas a prueba con gente que pudiera usarlas.
 
@@ -42,7 +42,7 @@ Los compromisos académicos redujeron el tiempo que el equipo podía dedicar a l
 
 ### 2024 · Un primer acercamiento a los sistemas educativos
 
-JERE desarrolló un bot para la plataforma educativa **Gnosoft**. Ese proyecto lo llevó a mirar con más atención cómo funcionan algunas de las herramientas que usamos a diario en Colombia y qué pasa cuando su diseño, accesibilidad o seguridad reciben poca atención.
+Jere desarrolló un bot para la plataforma educativa **Gnosoft**. Ese proyecto lo llevó a mirar con más atención cómo funcionan algunas de las herramientas que usamos a diario en Colombia y qué pasa cuando su diseño, accesibilidad o seguridad reciben poca atención.
 
 La experiencia amplió el campo de trabajo. Ya habíamos construido herramientas para que una comunidad gestionara mejor sus solicitudes. Ahora también nos interesaba construir software que facilitara tareas cotidianas para estudiantes, docentes e instituciones.
 
@@ -52,7 +52,7 @@ Darkian tomó forma como empresa a partir de ese recorrido. Conservamos el traba
 
 Queremos que desde Colombia se construyan herramientas capaces de responder a necesidades locales y competir en mercados exigentes. Para nosotros, incorporar inteligencia artificial empieza por identificar dónde puede mejorar un proceso concreto, desde preparar ejercicios para un estudiante hasta integrar un asistente en el flujo de atención de un negocio.
 
-La historia completa de esos primeros años está contada por JERE en [*Del poder: cómo transformar el sistema desde dentro*](https://bravosole.com/blog/del-poder).
+La historia completa de esos primeros años está contada por Jere en [*Del poder: cómo transformar el sistema desde dentro*](https://bravosole.com/blog/del-poder).
 
 También puedes conocer la trayectoria y los proyectos personales de nuestros fundadores en [bravosole.com](https://bravosole.com/) y [sirrett.dev](https://sirrett.dev/).
 
@@ -60,7 +60,7 @@ También puedes conocer la trayectoria y los proyectos personales de nuestros fu
 
 ### DarkPro (Dark)
 
-**DarkPro** es nuestro bot multipropósito para Discord. Lo construimos para comunidades que quieren gestionar desde el mismo servidor tareas de moderación, participación y soporte. En mayo de 2026, [JERE contó](https://bravosole.com/blog/del-poder) que el bot ayudaba a **más de 200 comunidades** de Discord.
+**DarkPro** es nuestro bot multipropósito para Discord. Lo construimos para comunidades que quieren gestionar desde el mismo servidor tareas de moderación, participación y soporte. En mayo de 2026, [Jere contó](https://bravosole.com/blog/del-poder) que el bot ayudaba a **más de 200 comunidades** de Discord.
 
 | Función | Cómo se usa en una comunidad |
 | --- | --- |
@@ -146,7 +146,7 @@ Clases virtuales en vivo para aprender a programar desde cero y publicar un proy
 
 | Persona | Rol | Sitio web |
 | --- | --- | --- |
-| **Marcelo Bravo Solé (JERE)** · [@jeremiasbots](https://github.com/jeremiasbots) | Fundador y presidente | [bravosole.com](https://bravosole.com/) |
+| **Marcelo Bravo Solé (Jere)** · [@jeremiasbots](https://github.com/jeremiasbots) | Fundador y presidente | [bravosole.com](https://bravosole.com/) |
 | **Sebastián Sirrett** | Cofundador y vicepresidente | [sirrett.dev](https://sirrett.dev/) |
 | **Samuel Muriel** | Vicepresidente segundo y líder de producto | |
 | **Aldair Orellana Pulce** | Coordinador académico | |
